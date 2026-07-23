@@ -21,14 +21,14 @@
     <parent>
         <groupId>org.flywaydb</groupId>
         <artifactId>flyway-parent</artifactId>
-        <version>11.9.0</version>
+        <version>12.4.0</version>
         <relativePath/>
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
     <artifactId>flyway-community-db-support</artifactId>
     <packaging>pom</packaging>
-    <version>10.25.15</version>
+    <version>12.4.0-shd</version>
     <name>${project.artifactId}</name>
 
     <modules>
@@ -44,10 +44,11 @@
         <module>flyway-database-timeplus</module>
         <module>flyway-database-questdb</module>
         <module>flyway-database-iris</module>
+        <module>flyway-database-cache</module>
     </modules>
 
     <properties>
-        <version.flyway>11.9.0</version.flyway>
+        <version.flyway>12.4.0</version.flyway>
     </properties>
 
     <dependencyManagement>
