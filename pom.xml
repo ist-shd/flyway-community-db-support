@@ -21,14 +21,14 @@
     <parent>
         <groupId>org.flywaydb</groupId>
         <artifactId>flyway-parent</artifactId>
-        <version>12.4.0</version>
+        <version>12.11.0</version>
         <relativePath/>
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
     <artifactId>flyway-community-db-support</artifactId>
     <packaging>pom</packaging>
-    <version>12.4.0-shd</version>
+    <version>12.11.0-shd</version>
     <name>${project.artifactId}</name>
 
     <modules>
@@ -48,7 +48,7 @@
     </modules>
 
     <properties>
-        <version.flyway>12.4.0</version.flyway>
+        <version.flyway>12.11.0</version.flyway>
     </properties>
 
     <dependencyManagement>

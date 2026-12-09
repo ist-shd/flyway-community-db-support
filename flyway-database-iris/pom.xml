@@ -7,7 +7,7 @@
   <parent>
     <groupId>org.flywaydb</groupId>
     <artifactId>flyway-community-db-support</artifactId>
-    <version>12.4.0-shd</version>
+    <version>12.11.0-shd</version>
   </parent>
 
   <artifactId>flyway-database-iris</artifactId>
